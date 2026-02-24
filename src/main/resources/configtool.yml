@@ -1,0 +1,9 @@
+plugin: "CommandLogger.v1 - BL"
+author: Lolek
+configs:
+  - path: config.yml
+    label: "Main Config"
+  - path: items.yml
+    label: "Command Icons"
+  - path: stats.yml
+    label: "Player Statistics"

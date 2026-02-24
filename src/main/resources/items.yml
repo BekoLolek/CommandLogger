@@ -1,0 +1,25 @@
+# CommandLogger - Custom item icons for command log entries
+# Map a base command name (without slash) to a Material name.
+# The material name is resolved through VersionAdapter for cross-version safety.
+# If a command is not listed here, it defaults to PAPER.
+
+# default icon for unlisted commands
+default: PAPER
+
+# Example command-specific icons
+commands:
+  ban: REDSTONE
+  kick: IRON_BOOTS
+  mute: BARRIER
+  tp: ENDER_PEARL
+  gamemode: COMMAND_BLOCK
+  give: CHEST
+  kill: DIAMOND_SWORD
+  heal: GOLDEN_APPLE
+  fly: FEATHER
+  weather: SUNFLOWER
+  time: CLOCK
+  enchant: ENCHANTED_BOOK
+  warp: COMPASS
+  home: RED_BED
+  spawn: NETHER_STAR

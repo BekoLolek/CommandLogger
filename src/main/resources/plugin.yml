@@ -1,0 +1,29 @@
+name: CommandLogger
+version: '1'
+main: dev.bekololek.commandlogger.Main
+api-version: "1.19"
+description: Logs player commands to MySQL and provides an in-game GUI viewer
+authors: [Lolek]
+
+depend: [VersionAdapter]
+softdepend: [Vault, PlaceholderAPI]
+
+commands:
+  commandlogger:
+    description: CommandLogger main command
+    usage: /commandlogger <reload|view|stats>
+    aliases: [cmdlog]
+
+permissions:
+  commandlogger.admin:
+    description: Reload config
+    default: op
+  commandlogger.view:
+    description: View command logs in GUI
+    default: op
+  commandlogger.stats:
+    description: View own stats
+    default: true
+  commandlogger.stats.others:
+    description: View other players' stats
+    default: op

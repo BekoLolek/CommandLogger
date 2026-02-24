@@ -1,0 +1,23 @@
+# CommandLogger Configuration
+
+# MySQL database connection settings
+database:
+  # JDBC connection URL
+  url: "jdbc:mysql://localhost:3306/minecraft"
+  # Database username
+  user: "root"
+  # Database password
+  password: "password"
+
+# Commands to exclude from logging
+# Use the full command with leading slash, lowercase
+ignored-commands:
+  - "/msg"
+  - "/r"
+  - "/me"
+  - "/tell"
+  - "/whisper"
+  - "/reply"
+
+# Prefix shown on all plugin messages
+prefix: "&8[&6CommandLogger&8] "
